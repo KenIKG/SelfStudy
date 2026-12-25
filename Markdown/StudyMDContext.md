@@ -187,6 +187,8 @@
 
 - **[중요] 벽단자에서 CAT8 선으로 Iptime AX3000Q 유무선 공유기로 연결되어 있음. 메인 PC, 서버 PC, Nanokvm, PS4가 연결되어 있어 유선 포트 여분 없음**
 
+- *[참고] 내부망 내에서 유선으로 연결된 PC 간에는 1Gbps 속도 사용 가능*
+
 - *[참고] 공유기 Wiregurad 내장 서버 사용중, DDNS 등록하여 사용중.*
 
 - *[참고] Wireguard와 Moonlight/Sunshine으로 메인 PC 및 서버 PD에서 원격 GUI 환경 사용 가능. 서버 PC에는 추가적으로 SSH 서버 기본 실행중임.*
