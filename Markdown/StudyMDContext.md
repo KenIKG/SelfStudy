@@ -194,7 +194,7 @@
 
 - *[참고] 공유기 WireGuard 내장 서버 사용중, DDNS 등록하여 사용중.*
 
-- *[참고] Wireguard와 Moonlight/Sunshine으로 메인 PC 및 서버 PD에서 원격 GUI 환경 사용 가능. 서버 PC에는 추가적으로 SSH 서버 기본 실행중임.*
+- *[참고] Wireguard와 Moonlight/Sunshine으로 메인 PC 및 서버 PC에서 원격 GUI 환경 사용 가능. 서버 PC에는 추가적으로 SSH 서버 기본 실행중임.*
 
 - Wol 설정되어 있어 메인 PC와 서버 PC 원격 On 가능
 
