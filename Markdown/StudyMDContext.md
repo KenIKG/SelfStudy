@@ -61,6 +61,15 @@
 
 </purpose>
 
+## 학습 계획
+
+<plan>
+
+1. [] git 사용법 학습 (기본적인 git init 및 remote 설정 방법, add commit push/pull 등은 알고 있고, switch 같은 branch 생성 및 이동 명령어는 숙지하고 있으나, 충돌 해결 같은 더 고급 기능을 사용해 보고 싶음.)
+2. 추후 계획은 claude의 조언에 맡기도록 하겠음. 
+
+</plan>
+
 ## 학습 환경
 
 <env>
